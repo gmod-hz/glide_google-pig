@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/psnm/pig/pig"
+    "$surfaceprop" "flesh"
+
+    "$lightwarptexture" "models/psnm/pig/toon_all"
+    "$phong" "1"
+    "$phongexponent" "8"
+    "$phongboost" "0.25"
+    "$phongfresnelranges" "[0.2 0.5 1]"
+    "$halflambert" "1"
+}
